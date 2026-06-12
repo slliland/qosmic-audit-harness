@@ -1,0 +1,77 @@
+[
+  {
+    "check": "SSL Certificate",
+    "status": "Pass",
+    "detail": "Store URL uses HTTPS"
+  },
+  {
+    "check": "HTTPS Redirect",
+    "status": "Warn",
+    "detail": "HTTP version returned 403 during crawler check; HTTPS storefront loaded successfully"
+  },
+  {
+    "check": "Sitemap",
+    "status": "Warn",
+    "detail": "sitemap.xml returned HTTP 403"
+  },
+  {
+    "check": "Robots.txt",
+    "status": "Pass",
+    "detail": "robots.txt returned HTTP 200"
+  },
+  {
+    "check": "Critical Pages Loading",
+    "status": "Warn",
+    "detail": "Utility page 404: https://gingerpeople.com/cart, https://gingerpeople.com/search?q=store"
+  },
+  {
+    "check": "Meta Tags",
+    "status": "Pass",
+    "detail": "Homepage has title and meta description"
+  },
+  {
+    "check": "Structured Data",
+    "status": "Pass",
+    "detail": "JSON-LD structured data found on homepage"
+  },
+  {
+    "check": "Favicon",
+    "status": "Pass",
+    "detail": "Favicon link found on homepage"
+  },
+  {
+    "check": "Mobile-Friendly",
+    "status": "Pass",
+    "detail": "Mobile viewport homepage screenshot captured"
+  },
+  {
+    "check": "Page Speed Mobile",
+    "status": "Warn",
+    "detail": "Not measured during crawl"
+  },
+  {
+    "check": "Page Speed Desktop",
+    "status": "Warn",
+    "detail": "Not measured during crawl"
+  },
+  {
+    "check": "Broken Links",
+    "status": "Fail",
+    "detail": "404 on https://gingerpeople.com/cart, https://gingerpeople.com/search?q=store"
+  },
+  {
+    "check": "Image Optimization",
+    "status": "Warn",
+    "detail": "Not measured during crawl"
+  },
+  {
+    "check": "Cookie/Privacy",
+    "status": "Pass",
+    "detail": "Privacy link found in crawled pages"
+  },
+  {
+    "check": "Checkout Reachable",
+    "status": "Fail",
+    "detail": "Cart URL returned 404; checkout not reachable"
+  }
+]

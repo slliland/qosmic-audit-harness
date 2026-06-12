@@ -1,0 +1,77 @@
+[
+  {
+    "check": "SSL Certificate",
+    "status": "Pass",
+    "detail": "Store URL uses HTTPS"
+  },
+  {
+    "check": "HTTPS Redirect",
+    "status": "Warn",
+    "detail": "HTTP 200 for http://zenrojas.com"
+  },
+  {
+    "check": "Sitemap",
+    "status": "Pass",
+    "detail": "sitemap.xml returned HTTP 200"
+  },
+  {
+    "check": "Robots.txt",
+    "status": "Pass",
+    "detail": "robots.txt returned HTTP 200"
+  },
+  {
+    "check": "Critical Pages Loading",
+    "status": "Pass",
+    "detail": "Homepage and product pages loaded"
+  },
+  {
+    "check": "Meta Tags",
+    "status": "Pass",
+    "detail": "Homepage has title and meta description"
+  },
+  {
+    "check": "Structured Data",
+    "status": "Warn",
+    "detail": "No JSON-LD structured data detected on homepage"
+  },
+  {
+    "check": "Favicon",
+    "status": "Warn",
+    "detail": "No favicon link detected on homepage"
+  },
+  {
+    "check": "Mobile-Friendly",
+    "status": "Pass",
+    "detail": "Mobile viewport homepage screenshot captured"
+  },
+  {
+    "check": "Page Speed Mobile",
+    "status": "Warn",
+    "detail": "Not measured during crawl"
+  },
+  {
+    "check": "Page Speed Desktop",
+    "status": "Warn",
+    "detail": "Not measured during crawl"
+  },
+  {
+    "check": "Broken Links",
+    "status": "Pass",
+    "detail": "All crawled pages returned HTTP < 400"
+  },
+  {
+    "check": "Image Optimization",
+    "status": "Warn",
+    "detail": "Not measured during crawl"
+  },
+  {
+    "check": "Cookie/Privacy",
+    "status": "Pass",
+    "detail": "Privacy link found in crawled pages"
+  },
+  {
+    "check": "Checkout Reachable",
+    "status": "Pass",
+    "detail": "Cart or checkout surface reachable"
+  }
+]

@@ -1,0 +1,272 @@
+{
+  "storeSlug": "gingerpeople",
+  "evaluatedAt": "2026-06-12T17:53:30.759Z",
+  "reportPath": "sample_output/gingerpeople_audit.md",
+  "total_score": 97,
+  "pass_fail": "pass",
+  "category_scores": {
+    "contract_compliance": 20,
+    "evidence_grounding": 24,
+    "cro_quality": 20,
+    "pillar_diversity": 8,
+    "technical_checks": 15,
+    "generalization": 10
+  },
+  "checks": [
+    {
+      "id": "section-executive-summary",
+      "name": "Section present: Executive summary",
+      "passed": true,
+      "detail": "Found",
+      "category": "contract_compliance",
+      "points": 3,
+      "maxPoints": 3
+    },
+    {
+      "id": "section-proposed-experiments",
+      "name": "Section present: Proposed experiments",
+      "passed": true,
+      "detail": "Found",
+      "category": "contract_compliance",
+      "points": 3,
+      "maxPoints": 3
+    },
+    {
+      "id": "section-competitor-analysis",
+      "name": "Section present: Competitor analysis",
+      "passed": true,
+      "detail": "Found",
+      "category": "contract_compliance",
+      "points": 3,
+      "maxPoints": 3
+    },
+    {
+      "id": "section-technical-checks",
+      "name": "Section present: Technical checks",
+      "passed": true,
+      "detail": "Found",
+      "category": "contract_compliance",
+      "points": 3,
+      "maxPoints": 3
+    },
+    {
+      "id": "experiment-count",
+      "name": "Exactly 10 proposed experiments",
+      "passed": true,
+      "detail": "Found 10 experiment(s)",
+      "category": "contract_compliance",
+      "points": 4,
+      "maxPoints": 4
+    },
+    {
+      "id": "competitor-count",
+      "name": "Competitor table has 3 to 4 competitors",
+      "passed": true,
+      "detail": "Found 4 competitor row(s)",
+      "category": "contract_compliance",
+      "points": 4,
+      "maxPoints": 4
+    },
+    {
+      "id": "experiment-evidence-present",
+      "name": "Every experiment has an Evidence field",
+      "passed": true,
+      "detail": "All experiments include Evidence",
+      "category": "evidence_grounding",
+      "points": 3,
+      "maxPoints": 3
+    },
+    {
+      "id": "experiment-evidence-grounded",
+      "name": "Evidence references crawled screenshots or URLs",
+      "passed": true,
+      "detail": "All evidence references crawl artifacts",
+      "category": "evidence_grounding",
+      "points": 3,
+      "maxPoints": 3
+    },
+    {
+      "id": "evidence-screenshots-exist",
+      "name": "Evidence screenshot paths exist on disk",
+      "passed": true,
+      "detail": "All cited screenshot files exist under artifacts/",
+      "category": "evidence_grounding",
+      "points": 4,
+      "maxPoints": 4
+    },
+    {
+      "id": "evidence-urls-in-crawl",
+      "name": "Evidence URLs appear in pages.json urls or links",
+      "passed": true,
+      "detail": "All evidence URLs are present in the crawl",
+      "category": "evidence_grounding",
+      "points": 4,
+      "maxPoints": 4
+    },
+    {
+      "id": "experiment-urls-valid",
+      "name": "Experiment URLs are crawled or discovered in links",
+      "passed": true,
+      "detail": "All experiment URLs are grounded in the crawl",
+      "category": "evidence_grounding",
+      "points": 4,
+      "maxPoints": 4
+    },
+    {
+      "id": "executive-summary-citations",
+      "name": "Executive summary includes at least 2 artifact citations",
+      "passed": true,
+      "detail": "Found 3 artifact citation(s)",
+      "category": "evidence_grounding",
+      "points": 4,
+      "maxPoints": 5
+    },
+    {
+      "id": "evidence-not-over-reused",
+      "name": "Evidence is not reused across more than 2 experiments",
+      "passed": true,
+      "detail": "No single evidence citation is reused more than twice",
+      "category": "evidence_grounding",
+      "points": 2,
+      "maxPoints": 2
+    },
+    {
+      "id": "experiment-required-fields",
+      "name": "Experiments include hypothesis, primary change, KPI, and decision rule",
+      "passed": true,
+      "detail": "All required experiment fields present",
+      "category": "cro_quality",
+      "points": 3,
+      "maxPoints": 3
+    },
+    {
+      "id": "experiment-not-vague",
+      "name": "Experiments avoid vague recommendations",
+      "passed": true,
+      "detail": "No vague experiment wording detected",
+      "category": "cro_quality",
+      "points": 2,
+      "maxPoints": 2
+    },
+    {
+      "id": "experiment-expected-lift",
+      "name": "Each experiment includes an expected lift range",
+      "passed": true,
+      "detail": "All experiments include a +X–Y% lift range",
+      "category": "cro_quality",
+      "points": 4,
+      "maxPoints": 4
+    },
+    {
+      "id": "experiment-confidence-range",
+      "name": "Each experiment confidence is between 50% and 90%",
+      "passed": true,
+      "detail": "All confidence values are within 50–90%",
+      "category": "cro_quality",
+      "points": 4,
+      "maxPoints": 4
+    },
+    {
+      "id": "experiment-specific-kpi",
+      "name": "Experiment KPIs are specific, not generic",
+      "passed": true,
+      "detail": "All primary KPIs are specific",
+      "category": "cro_quality",
+      "points": 4,
+      "maxPoints": 4
+    },
+    {
+      "id": "experiment-primary-change-length",
+      "name": "Primary changes are specific (at least 12 words)",
+      "passed": true,
+      "detail": "All primary changes are sufficiently specific",
+      "category": "cro_quality",
+      "points": 3,
+      "maxPoints": 3
+    },
+    {
+      "id": "pillar-coverage",
+      "name": "All 5 pillars are represented",
+      "passed": true,
+      "detail": "Conversion, AOV, Retention, Acquisition, and Performance are all present",
+      "category": "pillar_diversity",
+      "points": 6,
+      "maxPoints": 6
+    },
+    {
+      "id": "pillar-balance",
+      "name": "No pillar dominates with more than 4 experiments",
+      "passed": true,
+      "detail": "Conversion has 4 experiments; distribution is acceptable but heavy",
+      "category": "pillar_diversity",
+      "points": 2,
+      "maxPoints": 4
+    },
+    {
+      "id": "technical-row-count",
+      "name": "Technical checks table has around 15 rows",
+      "passed": true,
+      "detail": "Found 15 technical check row(s)",
+      "category": "technical_checks",
+      "points": 3,
+      "maxPoints": 3
+    },
+    {
+      "id": "technical-valid-statuses",
+      "name": "Technical check statuses are Pass, Warn, or Fail only",
+      "passed": true,
+      "detail": "All technical check statuses are valid",
+      "category": "technical_checks",
+      "points": 2,
+      "maxPoints": 2
+    },
+    {
+      "id": "technical-table-present",
+      "name": "Technical checks section includes a markdown table",
+      "passed": true,
+      "detail": "Markdown table found",
+      "category": "technical_checks",
+      "points": 2,
+      "maxPoints": 2
+    },
+    {
+      "id": "technical-statuses-match-json",
+      "name": "Technical check statuses match technical_checks.json",
+      "passed": true,
+      "detail": "All technical check statuses match crawl artifacts",
+      "category": "technical_checks",
+      "points": 4,
+      "maxPoints": 4
+    },
+    {
+      "id": "technical-fail-preserved",
+      "name": "Fail statuses from technical_checks.json are preserved",
+      "passed": true,
+      "detail": "Preserved 2 Fail status(es) from crawl",
+      "category": "technical_checks",
+      "points": 4,
+      "maxPoints": 4
+    },
+    {
+      "id": "competitor-category-relevance",
+      "name": "Competitor analysis overlaps with inferred store category",
+      "passed": true,
+      "detail": "6 category term(s) overlap: ginger, nausea, candy, chew, motion sickness",
+      "category": "generalization",
+      "points": 7,
+      "maxPoints": 7
+    },
+    {
+      "id": "competitor-duplicate-set",
+      "name": "Competitor set is not duplicated across store reports",
+      "passed": true,
+      "detail": "Competitor set appears store-specific",
+      "category": "generalization",
+      "points": 3,
+      "maxPoints": 3
+    }
+  ],
+  "warnings": [],
+  "top_failures": [],
+  "repair_instructions": []
+}
